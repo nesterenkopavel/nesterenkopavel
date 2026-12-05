@@ -16,9 +16,9 @@ helps and plain deterministic code everywhere else.
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [brand-namer](https://github.com/nesterenkopavel/brand-namer) | Brief-driven naming studio with four territories, linguistic scoring, DNS signals, and Markdown/JSON export. | Python, FastAPI, xAI |
-| [scope-pilot](https://github.com/nesterenkopavel/scope-pilot) | AI brief-to-scope estimator plus SQLite utilization tracking, burn rate, and margin forecast. | Python, FastAPI, SQLite, xAI |
+| [scope-pilot](https://github.com/nesterenkopavel/scope-pilot) | Detailed AI brief decomposition into phases, roles, and hours, plus SQLite time tracking, burn rate, and margin forecast. | Python, FastAPI, SQLite, xAI |
 | [editorial-pipeline](https://github.com/nesterenkopavel/editorial-pipeline) | Human-in-the-loop editorial workflow with a review state machine and an OpenAI-compatible gateway. | Python, SQLite, LiteLLM |
-| [presale-estimator](https://github.com/nesterenkopavel/presale-estimator) | Deterministic rate-card and scope estimation with validation gates and proposal export. | Python |
+| [presale-estimator](https://github.com/nesterenkopavel/presale-estimator) | Fast, deterministic presale and tender estimates from a service catalog and rate card, with validation gates and proposal export. | Python |
 | [client-pulse](https://github.com/nesterenkopavel/client-pulse) | Privacy-first customer feedback analytics: wave metrics, theme screening, PII guard, static dashboard. | Python, static HTML |
 
 ## How I work
